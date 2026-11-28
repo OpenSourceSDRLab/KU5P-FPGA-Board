@@ -1,0 +1,8 @@
+set_property IOSTANDARD LVCMOS18 [get_ports clk_in1_0]
+set_property PACKAGE_PIN E18 [get_ports clk_in1_0]
+set_property IOSTANDARD LVCMOS33 [get_ports resetn_0]
+set_property PACKAGE_PIN AF14 [get_ports resetn_0]
+set_property IOSTANDARD LVCMOS33 [get_ports uart_rtl_0_rxd]
+set_property IOSTANDARD LVCMOS33 [get_ports uart_rtl_0_txd]
+set_property PACKAGE_PIN Y13 [get_ports uart_rtl_0_rxd]
+set_property PACKAGE_PIN AA13 [get_ports uart_rtl_0_txd]

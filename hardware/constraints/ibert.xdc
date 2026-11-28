@@ -1,0 +1,8 @@
+set_property IOSTANDARD LVCMOS33 [get_ports qsfp_lpmode]
+set_property IOSTANDARD LVCMOS33 [get_ports qsfp_resetn]
+set_property PACKAGE_PIN W14 [get_ports qsfp_lpmode]
+set_property PACKAGE_PIN AE13 [get_ports qsfp_resetn]
+set_property PACKAGE_PIN AA5 [get_ports {gty_txp_o[0]}]
+set_property PACKAGE_PIN W5 [get_ports {gty_txp_o[1]}]
+set_property PACKAGE_PIN U5 [get_ports {gty_txp_o[2]}]
+set_property PACKAGE_PIN R5 [get_ports {gty_txp_o[3]}]

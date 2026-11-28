@@ -1,0 +1,17 @@
+.DS_Store
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+.metadata/
+*.jou
+*.log
+*.str
+*.bit
+*.ltx
+*.mcs
+*.prm
+*.elf

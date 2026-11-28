@@ -1,0 +1,31 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.2",
+   "Default View_TopLeft":"-234,-10",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:9.0 non-TLS
+#  -string -flagsOSRD
+preplace port C0_DDR4 -pg 1 -lvl 3 -x 750 -y 410 -defaultsOSRD
+preplace port S00_AXI -pg 1 -lvl 0 -x 0 -y 50 -defaultsOSRD
+preplace port C0_SYS_CLK -pg 1 -lvl 0 -x 0 -y 430 -defaultsOSRD
+preplace port init_calib_complete -pg 1 -lvl 3 -x 750 -y 430 -defaultsOSRD
+preplace port ddr4_rst -pg 1 -lvl 0 -x 0 -y 490 -defaultsOSRD
+preplace port ddr4_ui_clk -pg 1 -lvl 3 -x 750 -y 490 -defaultsOSRD
+preplace portBus peripheral_aresetn -pg 1 -lvl 3 -x 750 -y 570 -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 1 -x 200 -y 110 -defaultsOSRD
+preplace inst ddr4_0 -pg 1 -lvl 2 -x 550 -y 460 -defaultsOSRD
+preplace inst rst_ddr4_0_300M -pg 1 -lvl 1 -x 200 -y 330 -defaultsOSRD
+preplace netloc ddr4_0_c0_ddr4_ui_clk 1 0 3 20 580 NJ 580 730
+preplace netloc ddr4_0_c0_ddr4_ui_clk_sync_rst 1 0 3 30 590 NJ 590 720
+preplace netloc ddr4_0_c0_init_calib_complete 1 2 1 NJ 430
+preplace netloc rst_ddr4_0_300M_peripheral_aresetn1 1 0 3 30 230 370 570 NJ
+preplace netloc sys_rst_0_1 1 0 2 NJ 490 NJ
+preplace netloc S00_AXI_1 1 0 1 NJ 50
+preplace netloc C0_SYS_CLK_0_1 1 0 2 NJ 430 NJ
+preplace netloc axi_interconnect_0_M00_AXI 1 1 1 380 110n
+preplace netloc ddr4_0_C0_DDR4 1 2 1 NJ 410
+levelinfo -pg 1 0 200 550 750
+pagesize -pg 1 -db -bbox -sgen -140 -10 950 600
+"
+}
+
